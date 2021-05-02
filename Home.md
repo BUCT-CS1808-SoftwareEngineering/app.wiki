@@ -28,7 +28,7 @@
 
 * [第九周会议](./Team-3-Week-9-Conference)
 
-# 三. 四组周记
+# 三. 四组周记以及会议文档
 
 * [第六周周记](./Team-4-Week-6-Notes)
 * [第六周会议](./Team-4-Week-6-Conference)
