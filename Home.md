@@ -28,8 +28,10 @@
 * [第八周会议](./Team-3-Week-8-Conference)
 
 * [第九周周记](./Team-3-Week-9-Notes)
-
 * [第九周会议](./Team-3-Week-9-Conference)
+
+* [第十周周记](./Team-3-Week-10-Notes)
+
 
 # 三. 四组周记以及会议文档
 
