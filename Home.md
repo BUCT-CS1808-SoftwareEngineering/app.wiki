@@ -62,3 +62,6 @@
 
 * [第十二周周记](./Team-4-Week-12-Notes)
 * [第十二周会议](./Team-4-Week-12-Conference)
+
+* [第十三周周记](./Team-4-Week-13-Notes)
+* [第十三周会议](./Team-4-Week-13-Conference)
